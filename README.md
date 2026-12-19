@@ -1,8 +1,7 @@
 <h1 align="center">DupeFinder</h1>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p align="center"><em>Fast file deduplication and disk space analyzer for Windows, Linux, and macOS.</em></p>
-
-
 
 DupeFinder scans directories to identify duplicate files using cryptographic hashes. It supports multiple hash algorithms, configurable file filters, and various actions including reporting, deleting, hardlinking, or moving duplicate files.
 
@@ -137,3 +136,7 @@ prove -l t/
 ## License
 
 Apache License 2.0 - see [LICENSE](LICENSE)
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
